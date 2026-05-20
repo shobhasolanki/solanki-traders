@@ -32,8 +32,8 @@ const Navbar = () => {
     <header
       className={`fixed top-0 left-0 right-0 z-[100] transition-all duration-500 ${
         scrolled
-          ? "bg-white/90 backdrop-blur-xl shadow-lg py-2"
-          : "bg-transparent py-5"
+  ? "bg-white/90 backdrop-blur-xl border-b border-black/5 py-2 md:py-3"
+: "bg-gradient-to-b from-black/60 to-transparent py-2 md:py-5"
       }`}
     >
       <div className="container mx-auto flex items-center justify-between px-6">
@@ -44,7 +44,7 @@ const Navbar = () => {
             whileHover={{ scale: 1.05 }}
             src={logo}
             alt="Logo"
-            className="h-14 md:h-16 w-auto object-contain"
+            className="h-10 sm:h-12 md:h-16 w-auto object-contain"
           />
         </Link>
 

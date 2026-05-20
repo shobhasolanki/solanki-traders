@@ -1,18 +1,10 @@
 import Layout from "@/components/Layout";
 import shopInterior from "@/assets/shop-interior.jpg";
-import navin from "@/assets/navin.jpg";
-import shravan from "@/assets/shravan.jpg";
-import nitesh from "@/assets/nitesh.jpg";
-import shobha from "@/assets/shobha.jpg";
+
 import CountUp from "react-countup";
 import { motion } from "framer-motion";
 
-const teamMembers = [
-  { name: "Navin Solanki", role: "Founder", image: navin },
-  { name: "Shravan Bhati", role: "Operations Head", image: shravan },
-  { name: "Nitesh Solanki", role: "Marketing", image: nitesh },
-  { name: "Shobha Solanki", role: "Sales", image: shobha },
-];
+
 
 const About = () => {
   return (
@@ -134,75 +126,175 @@ const About = () => {
 
         </motion.div>
 
+{/* MISSION + VISION SECTION */}
+<motion.div
+  initial={{ opacity: 0, y: 80 }}
+  whileInView={{ opacity: 1, y: 0 }}
+  transition={{ duration: 1 }}
+  className="grid md:grid-cols-2 gap-8 mb-24"
+>
 
-        {/* TEAM SECTION */}
-        <motion.h2
-          initial={{ opacity: 0, y: 80 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1 }}
-          className="font-heading text-3xl font-bold text-center mb-14"
-        >
-          Meet Our Team
-        </motion.h2>
+  {/* MISSION */}
+  <motion.div
+    whileHover={{ y: -8 }}
+    className="relative overflow-hidden rounded-3xl bg-white border border-[#ece7df] p-10 shadow-xl hover:shadow-2xl transition-all duration-500"
+  >
+
+    <div className="absolute top-0 right-0 w-40 h-40 bg-[#b8863b]/10 blur-3xl rounded-full" />
+
+    <div className="relative z-10">
+
+      <div className="w-16 h-16 rounded-2xl bg-[#b8863b]/10 flex items-center justify-center mb-6">
+        <span className="text-3xl">🎯</span>
+      </div>
+
+      <h2 className="text-3xl font-bold mb-5 text-[#1f1f1f]">
+        Our Mission
+      </h2>
+
+      <p className="text-[#6b6b6b] leading-relaxed text-lg">
+        To provide premium architectural hardware solutions
+        that combine durability, functionality, and elegant
+        design for modern homes, offices, and commercial spaces.
+      </p>
+
+    </div>
+
+  </motion.div>
+
+  {/* VISION */}
+  <motion.div
+    whileHover={{ y: -8 }}
+    className="relative overflow-hidden rounded-3xl bg-[#faf8f5] border border-[#ece7df] p-10 shadow-xl hover:shadow-2xl transition-all duration-500"
+  >
+
+    <div className="absolute bottom-0 left-0 w-40 h-40 bg-[#d9c2a3]/20 blur-3xl rounded-full" />
+
+    <div className="relative z-10">
+
+      <div className="w-16 h-16 rounded-2xl bg-[#d9c2a3]/20 flex items-center justify-center mb-6">
+        <span className="text-3xl">🚀</span>
+      </div>
+
+      <h2 className="text-3xl font-bold mb-5 text-[#1f1f1f]">
+        Our Vision
+      </h2>
+
+      <p className="text-[#6b6b6b] leading-relaxed text-lg">
+        To become one of India’s most trusted architectural
+        hardware brands by delivering innovation, premium quality,
+        and exceptional customer experience.
+      </p>
+
+    </div>
+
+  </motion.div>
+
+</motion.div>
 
 
-        <div className="grid md:grid-cols-4 sm:grid-cols-2 gap-8">
+{/* WHY CHOOSE US SECTION */}
+<motion.section
+  initial={{ opacity: 0, y: 100 }}
+  whileInView={{ opacity: 1, y: 0 }}
+  transition={{ duration: 1 }}
+  className="relative overflow-hidden rounded-[40px] bg-gradient-to-br from-[#ffffff] via-[#f8f6f2] to-[#f3efe8] p-10 md:p-16 shadow-2xl border border-[#ece7df]"
+>
 
-          {teamMembers.map((member) => (
+  {/* Glow Background */}
+  <div className="absolute top-0 right-0 w-72 h-72 bg-[#b8863b]/10 blur-[120px] rounded-full" />
+  <div className="absolute bottom-0 left-0 w-72 h-72 bg-[#d9c2a3]/20 blur-[120px] rounded-full" />
 
-            <motion.div
-              key={member.name}
-              initial={{ opacity: 0, y: 80 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              whileHover={{ scale: 1.08 }}
-              transition={{ duration: 0.6 }}
-              className="bg-card border border-border rounded-xl overflow-hidden text-center shadow-lg"
-            >
+  <div className="relative z-10">
 
-              <img
-                src={member.image}
-                className="w-full h-48 object-cover"
-              />
+    {/* Heading */}
+    <div className="text-center mb-16">
 
-              <div className="p-5">
+      <p className="uppercase tracking-[6px] text-[#b8863b] text-sm font-semibold mb-4">
+        Why Choose Us
+      </p>
 
-                <h3 className="font-semibold text-lg">
-                  {member.name}
-                </h3>
+      <h2 className="text-4xl md:text-5xl font-black leading-tight text-[#1f1f1f]">
+        Trusted By Architects, <br />
+        Builders & Homeowners
+      </h2>
 
-                <p className="text-sm text-muted-foreground">
-                  {member.role}
-                </p>
+      <p className="text-[#6b6b6b] max-w-2xl mx-auto mt-6 text-lg">
+        We deliver premium architectural hardware solutions
+        designed for durability, elegance, and modern interiors.
+      </p>
 
-              </div>
+    </div>
 
-            </motion.div>
+    {/* CARDS */}
+    <div className="grid md:grid-cols-3 gap-8">
 
-          ))}
+      {/* CARD 1 */}
+      <motion.div
+        whileHover={{ y: -10 }}
+        className="bg-white border border-[#ece7df] rounded-3xl p-8 shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-500"
+      >
 
-        </div>
+        <div className="text-5xl mb-6">🏆</div>
+
+        <h3 className="text-2xl font-bold mb-4 text-[#1f1f1f]">
+          Premium Quality
+        </h3>
+
+        <p className="text-[#6b6b6b] leading-relaxed">
+          High-grade architectural hardware with premium finishes,
+          durability, and long-lasting performance.
+        </p>
+
+      </motion.div>
+
+      {/* CARD 2 */}
+      <motion.div
+        whileHover={{ y: -10 }}
+        className="bg-white border border-[#ece7df] rounded-3xl p-8 shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-500"
+      >
+
+        <div className="text-5xl mb-6">⚡</div>
+
+        <h3 className="text-2xl font-bold mb-4 text-[#1f1f1f]">
+          Modern Designs
+        </h3>
+
+        <p className="text-[#6b6b6b] leading-relaxed">
+          Stylish and elegant hardware collections crafted
+          for luxury interiors and contemporary spaces.
+        </p>
+
+      </motion.div>
+
+      {/* CARD 3 */}
+      <motion.div
+        whileHover={{ y: -10 }}
+        className="bg-white border border-[#ece7df] rounded-3xl p-8 shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-500"
+      >
+
+        <div className="text-5xl mb-6">🤝</div>
+
+        <h3 className="text-2xl font-bold mb-4 text-[#1f1f1f]">
+          Trusted Service
+        </h3>
+
+        <p className="text-[#6b6b6b] leading-relaxed">
+          Dedicated support, reliable product availability,
+          and customer satisfaction you can depend on.
+        </p>
+
+      </motion.div>
+
+    </div>
+
+  </div>
+
+</motion.section>
 
 
-        {/* EXTRA SECTION */}
-        <motion.div
-          initial={{ opacity: 0, y: 120 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1 }}
-          className="mt-28 bg-secondary rounded-xl p-12 text-center"
-        >
 
-          <h2 className="text-3xl font-heading font-bold mb-4">
-            Why Choose Us
-          </h2>
-
-          <p className="max-w-3xl mx-auto text-muted-foreground">
-            We provide high-quality architectural hardware with a focus
-            on durability, design, and customer satisfaction. Our goal
-            is to support architects, builders and homeowners with the
-            best hardware solutions available in the market.
-          </p>
-
-        </motion.div>
+    
 
       </div>
 
